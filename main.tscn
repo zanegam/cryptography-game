@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://baf71a66o1emt"]
+
+[ext_resource type="Script" uid="uid://b63u6oanjkoql" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Control" unique_id=1830762879]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ig7tw")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=849621283]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=674465477]
+layout_mode = 2
+
+[node name="LevelLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1686868010]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ProgressLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=530849110]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="CurrencyLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1289081599]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="FilesLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1888637254]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TimeLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1982254197]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="CurrencyBoostButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1089020956]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="GuessesBoostButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1630528464]
+unique_name_in_owner = true
+layout_mode = 2
